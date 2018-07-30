@@ -37,3 +37,5 @@ Aggregation & Composition:–
 
 
 ## Sequence Diagram diagram
+
+![Sequence Diagram](https://github.com/manpreet-k/webdev-summer2-2018-project/blob/master/Design/WeedHubSequenceDiagram.png)
