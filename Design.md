@@ -2,6 +2,6 @@
 
 ## Class Diagram
 
-![WeedHub UML.jpeg](https://github.com/manpreet-k/webdev-summer2-2018-project/tree/master/Design)
+![Class Diagram](https://github.com/manpreet-k/webdev-summer2-2018-project/blob/master/Design/WeedHubUML.jpeg)
 
 ## Sequence Diagram diagram
