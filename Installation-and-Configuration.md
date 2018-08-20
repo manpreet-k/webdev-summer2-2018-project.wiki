@@ -1,0 +1,1 @@
+This project can be deployed simply by calling ng serve. Care may need to be taken to change the NODE url (located in app/services/const-url.ts) if choosing to run the node server locally as well, rather than using the application hosted on heroku. 
