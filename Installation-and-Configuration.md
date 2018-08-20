@@ -1,1 +1,17 @@
-This project can be deployed simply by calling ng serve. Care may need to be taken to change the NODE url (located in app/services/const-url.ts) if choosing to run the node server locally as well, rather than using the application hosted on heroku. 
+# App deployed on heroku and can be found on: https://webdev-summer2-2018-project.herokuapp.com/
+
+### Instructions to install the client side application:
+
+* clone the repository
+* run _npm install_ 
+* launch the application in the browser by running _ng serve_ 
+
+### Configurations for client
+* If the database is locally hosted, then change the NODE url (located in app/services/const-url.ts) to point to the local server instance.
+
+### Instructions to install the server side application:
+* clone the repository
+* run _npm install_ 
+* set the database details as the local mongoDb instance
+* Change allow origins to allow the client URL in server.js
+* launch the application in the browser by running _npm start_ 
