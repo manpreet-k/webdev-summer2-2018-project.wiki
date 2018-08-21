@@ -29,3 +29,9 @@ Login as Retailer/Producer
 * Remove products from inventory
 * Add products to inventory
 * Modify attributes of products present in the inventory
+
+### User to Shopping car
+Login as Buyer
+* View the shopping cart
+* Add products to the shopping cart
+* Remove products from the shopping car
